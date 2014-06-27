@@ -7,7 +7,7 @@
 
 In the Minecraft data directory, there is a directory called 'config', containing the file 'structuregen.cfg'. You can freely edit that file to configure the mod.
 
-## Using more structures
+## File management
 
 If you get a hold of someone's structures, and want them to generate, simply place them in the corresponding directories.  
 The base directory 'structures' is located in the Minecraft data directory. It contains the following subdirectories:
