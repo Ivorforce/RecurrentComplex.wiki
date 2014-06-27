@@ -5,6 +5,8 @@ If you want to test a certain tag, simply shift-click any block that holds items
 
 To actually use one in a build, just place any amount of tags in a chest, dispenser, or similar. Upon generation, the tag will be replaced with its generated items. You can also use tags in other tags to recursively utilize their generation.
 
+Inventory generation tags work completely independently from the structures, so placing a tag in a chest, exporting the structure, and then later editing the tag again _will_ change the items that will generate in that chest. In that sense, it makes sense to use vanilla generation tags, since modders can modify them, and it thus creates a high mod compatibility.
+
 # Tag Types
 
 * **Single Item Generation Tag:** Generates a single item from the inventory generator (ignoring min and max items spawned from its configuration), in place of where the tag was.
