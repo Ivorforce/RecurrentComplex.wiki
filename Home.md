@@ -1,13 +1,13 @@
-[Using and Configuring the mod](https://www.google.com)
+[Using and Configuring the mod](https://github.com/Ivorforce/StructureGen/wiki/Using-and-configuring-the-mod)
 
-[Helpful Tools](https://www.google.com)
+[Helpful Tools](https://github.com/Ivorforce/StructureGen/wiki/Helpful-tools)
 
-[Designing a good structure](https://www.google.com)
+[Designing a good structure](https://github.com/Ivorforce/StructureGen/wiki/Designing-a-good-structure)
 
-[Designing a good inventory generator](https://www.google.com)
+[Designing a good inventory generator](https://github.com/Ivorforce/StructureGen/wiki/Designing-a-good-inventory-generator)
 
-[File management](https://www.google.com)
+[File management](https://github.com/Ivorforce/StructureGen/wiki/File-management)
 
-[Maze Generation](https://www.google.com)
+[Maze Generation](https://github.com/Ivorforce/StructureGen/wiki/Maze-generation)
 
-[Information for modders](https://www.google.com)
+[Information for modders](https://github.com/Ivorforce/StructureGen/wiki/Modding-Information)
