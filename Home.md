@@ -6,8 +6,6 @@
 
 [Designing a good inventory generator](https://github.com/Ivorforce/StructureGen/wiki/Designing-a-good-inventory-generator)
 
-[File management](https://github.com/Ivorforce/StructureGen/wiki/File-management)
-
 [Maze Generation](https://github.com/Ivorforce/StructureGen/wiki/Maze-generation)
 
 [Information for modders](https://github.com/Ivorforce/StructureGen/wiki/Modding-Information)
