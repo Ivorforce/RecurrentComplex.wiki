@@ -28,3 +28,24 @@ It's usually advisable to fill the whole of the maze area with negative space, t
 ### Step 4: Edit the maze data
 
 First, you can simply input the things you have already decided on - room size and maze dimensions. You can also specify a generation shift to move the maze a bit in each direction.
+
+You can also already directly enter the maze's exits - in rooms. If you want the place to enter from a certain room, and perhaps also exit from another, add these to the maze exits. It could be that the exits don't actually connect - that's a downside to complete randomization. To avoid this, increase the weight of rooms with many exits, and you will likely be fine :)
+
+### Step 5: Add the components
+
+Enter the section of the components, and one by one, enter the ones you need. The structure name is the one you exported it as, the weight specifies its probability to spawn, the rooms are the 'slots' in the maze that are occupied, and the exits show to what sides you have openings to walk into other rooms.   
+If you, for example, have a room twice the size of a normal room, it will have the rooms '0,0,0', '1,0,0', '0,0,1' and '1,0,1'. For the exits, walk back to the structure, and see at what spot (room) and to what direction they face. 
+
+### Step 6: Test dat shiz
+
+Export the structure, and simply generate it. If you have not made any mistakes, it should work flawlessly. Otherwise, go back and adjust the correct steps.
+
+### Step 7: Add more special rooms
+
+**Now** you can go wild with what you really want your maze to contain. Feel free to go crazy with big rooms, hidden exits, and whatever else.
+
+You can also make the structure bigger than specifically allowed to make it 'intersect' with the neighbors (always keep the same expansion to each side - it will center itself automatically). This can be dangerous, but also quite powerful if done right - you could make the door show what room you are entering, for example.
+
+From this point on, you are completely free. You can edit any of these steps to adjust it. You can also add more than one maze to a structure, or even connect them with pre-defined exits for interesting setups.
+
+When exporting, just place all the components in 'silentStructures', and the maze structure in 'genericStructures' to make it generate properly. 
