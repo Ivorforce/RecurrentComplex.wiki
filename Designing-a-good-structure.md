@@ -21,7 +21,7 @@ You are now in the structure configuration GUI.
 
 * **Rotatable:** Specifies if the structure is 'simple' enough to be rotated. Only check this if you are absolutely sure it will not mess up your build. Directionless blocks like stone, grass, or fences are always supported, and simple blocks with direction are be, too - like torches, chests, or stairs. Some blocks might not be though - the best way to find out is to simply test it.
 
-* **Mirrorable:** Specifies if the structure is 'simple' enough to be mirrored. This works similarly to 'rotatable', though it is even _less_ likely this is the case. Use with care.
+* **Mirrorable:** Specifies if the structure is 'simple' enough to be mirrored. This works similarly to 'rotatable', though it is even _less_ likely this is the case. Pretty much only directionless blocks support this, so use with care.
 
 * **Generation Category:** The type of structure this is. Decoration (~each 20 biomes) should affect gameplay very little at most, adventure (~each 200 biomes) contains mobs and chests, and 'rare' (~1000 biomes) can be anything that should not be spawned very often.
 
