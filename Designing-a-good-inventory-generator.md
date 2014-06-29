@@ -7,14 +7,14 @@ To actually use one in a build, just place any amount of tags in a chest, dispen
 
 Inventory generation tags work completely independently from the structures, so placing a tag in a chest, exporting the structure, and then later editing the tag again _will_ change the items that will generate in that chest. In that sense, it makes sense to use vanilla generation tags, since modders can modify them, and it thus creates a high mod compatibility.
 
-# Tag Types
+## Tag Types
 
 * **Single Item Generation Tag:** Generates a single item from the inventory generator (ignoring min and max items spawned from its configuration), in place of where the tag was.
 * **Inventory Generation Tag:** Fills the inventory according to the configuration of the tag. 
 * **Artifact Generation Tag:** Generates a single artifact - these have individual names, and are usually fairly powerful
 * **Book Generation Tag:** Generates a random book. Some are generic, some are poems, and some might be full stories. 
 
-# Custom Tags
+## Custom Tags
 
 If you want to edit an inventory generator, right click either its corresponding single item or inventory generation tag. It will open a GUI with its configuration.
 You can also edit an existing inventory generator, but save it under a different name later to copy the initial settings, should you only want to slightly differ from it.
