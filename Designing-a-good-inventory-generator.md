@@ -11,7 +11,7 @@ Inventory generation tags work completely independently from the structures, so 
 
 * **Single Item Generation Tag:** Generates a single item from the inventory generator (ignoring min and max items spawned from its configuration), in place of where the tag was.
 * **Inventory Generation Tag:** Fills the inventory according to the configuration of the tag. 
-* **Artefact Generation Tag:** Generates a single artefact - these have individual names, and are usually fairly powerful
+* **Artifact Generation Tag:** Generates a single artifact - these have individual names, and are usually fairly powerful
 * **Book Generation Tag:** Generates a random book. Some are generic, some are poems, and some might be full stories. 
 
 # Custom Tags
