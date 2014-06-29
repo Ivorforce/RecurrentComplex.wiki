@@ -5,7 +5,7 @@
 
 ## Feature Overview
 
-Just so you aren't lost, here's a quick overview as to what this mod actually does.
+Just so you aren't lost, here's a quick and concise overview as to what this mod actually does.
 
 * Have additional structures generate in a newly generated world
 * Add any number of structures to the automatic generation
