@@ -2,7 +2,7 @@ Editing structures can take veeeery long, and making them integrate into the ter
 
 Should you need more, don't be afraid to suggest them to me. :)
 
-# Selection
+## Selection
 
 Your player has a visible selection used for different things. Use the block selector items, or /selectSet to select things. It is used for the following things:
 
@@ -11,7 +11,7 @@ Your player has a visible selection used for different things. Use the block sel
 * **/selectNatural** is useful for adding a good basis of naturalFloor and negativeSpace blocks (explained below) for your structure
 * **selectReplace** can be used to replace all blocks of a certain type with another
 
-# Commands
+## Commands
 
 * **/strucReload** reloads all structures from the 'structures' directory on the fly
 * **/strucGen** generates a structure randomly like the world generator would do it
@@ -19,7 +19,7 @@ Your player has a visible selection used for different things. Use the block sel
 * **/strucExport** exports the current selection to a structure - you can also use a name to copy/overwrite a certain structure's world data
 * **/strucEdit** edits a certain structure's configuration without changing its world data
 
-# Items and Blocks
+## Items and Blocks
 
 * **naturalFloor:** Upon generation, this will ensure that your structure has a decent basis to stand on. Usually, you want to place this directly below your structure, with a little bit of fuzzy offset to it. The type of the block is selected from the surrounding blocks and the biome it is in, so it's fairly reliable. Keep in mind this can also be stone, so if you need grass, place grass on top, and use the natural floor below.
 
