@@ -3,6 +3,18 @@
 3. Place the mod in your mods directory (Located in the Minecraft data directory, where 'screenshots' are located as well)
 4. That's it! This setup will allow you to use all the tools included, and generate all default structures.
 
+## Feature Overview
+
+Just so you aren't lost, here's a quick overview as to what this mod actually does.
+
+* Have additional structures generate in a newly generated world
+* Add any number of structures to the automatic generation
+* Export and import structures (between worlds)
+* Easier building with special tools and commands
+* Add randomized chest content to generating structures
+* Generate structures within other structures
+* Design complete 2D and 3D mazes
+
 ## Confguration
 
 In the 'Mods' gui, you can select 'StructureGen' and then click 'config'. Keep in mind some option changes require a restart of MC.
