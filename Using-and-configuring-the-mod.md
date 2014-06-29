@@ -5,7 +5,7 @@
 
 ## Confguration
 
-In the Minecraft data directory, there is a directory called 'config', containing the file 'structuregen.cfg'. You can freely edit that file to configure the mod.
+In the 'Mods' gui, you can select 'StructureGen' and then click 'config'. Keep in mind some option changes require a restart of MC.
 
 ## File management
 
