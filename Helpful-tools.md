@@ -9,9 +9,9 @@ Your player has a visible selection used for different things. Use the block sel
 * **/selectFill** fills the area completely with any block - also random compositions of metadata
 * **/selectFillSphere** fills the area in the inner spheroid with any block - also random compositions of metadata. Use this for those annoying spheres or circles
 * **/selectNatural** is useful for adding a good basis of naturalFloor and negativeSpace blocks (explained below) for your structure
-* **selectReplace** can be used to replace all blocks of a certain type with another
-* **selectCopy** copies the selection to the internal clipboard
-* **selectMove** moves the selection, and its contents, to any position
+* **/selectReplace** can be used to replace all blocks of a certain type with another
+* **/selectCopy** copies the selection to the internal clipboard
+* **/selectMove** moves the selection, and its contents, to any position
 
 ## Commands
 
