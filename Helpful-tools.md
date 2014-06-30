@@ -4,7 +4,9 @@ Should you need more, don't be afraid to suggest them to me. :)
 
 ## Selection
 
-Your player has a visible selection used for different things. Use the block selector items, or /selectSet to select things. It is used for the following things:
+Your player has a visible selection used for different things. Use the block selector items, or /selectSet to select things. 
+To select an area, get yourself a (floating) block selector, and right click for position 1, and shift right click for position 2.
+It is used for the following things:
 
 * **/selectFill** fills the area completely with any block - also random compositions of metadata
 * **/selectFillSphere** fills the area in the inner spheroid with any block - also random compositions of metadata. Use this for those annoying spheres or circles
