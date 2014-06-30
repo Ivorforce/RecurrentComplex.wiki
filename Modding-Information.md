@@ -1,6 +1,6 @@
 Using this mod as a light dependency is very simple. 
 
-Simply send messages to the mod, using the FMLIntercommHandler. If you want to use the more advanced features of the mod, like spawning structures yourself, you will need to add it as a hard dependency.
+Simply send messages to the mod (ID: 'reccomplex'), using the FMLIntercommHandler. If you want to use the more advanced features of the mod, like spawning structures yourself, you will need to add it as a hard dependency.
 
 ## Intercomm Messages (Light dependency)
 
