@@ -10,6 +10,8 @@ Your player has a visible selection used for different things. Use the block sel
 * **/selectFillSphere** fills the area in the inner spheroid with any block - also random compositions of metadata. Use this for those annoying spheres or circles
 * **/selectNatural** is useful for adding a good basis of naturalFloor and negativeSpace blocks (explained below) for your structure
 * **selectReplace** can be used to replace all blocks of a certain type with another
+* **selectCopy** copies the selection to the internal clipboard
+* **selectMove** moves the selection, and its contents, to any position
 
 ## Commands
 
@@ -18,6 +20,7 @@ Your player has a visible selection used for different things. Use the block sel
 * **/strucImport** generates a structure from source, so that you can edit it again
 * **/strucExport** exports the current selection to a structure - you can also use a name to copy/overwrite a certain structure's world data
 * **/strucEdit** edits a certain structure's configuration without changing its world data
+* **/strucPaste** pastes the selection from the internal clipboard
 
 ## Items and Blocks
 
