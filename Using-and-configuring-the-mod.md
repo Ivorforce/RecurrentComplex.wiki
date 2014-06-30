@@ -15,7 +15,7 @@ Just so you aren't lost, here's a quick and concise overview as to what this mod
 * Generate structures within other structures
 * Design complete 2D and 3D mazes
 
-## Confguration
+## Configuration
 
 In the 'Mods' gui, you can select 'StructureGen' and then click 'config'. Keep in mind some option changes require a restart of MC.
 
