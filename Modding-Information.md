@@ -4,9 +4,9 @@ Simply send messages to the mod (ID: 'reccomplex'), using the FMLIntercommHandle
 
 ## Intercomm Messages (Light dependency)
 
-* **registerStructure** (String): Registers a generating structure. The structure is looked up in 'assets/SENDER-MODID/structures/genericStructures/NAME'.
-* **registerSilentStructure** (String): Registers a non-generating structure. The structure is looked up in 'assets/SENDER-MODID/structures/silentStructures/NAME'.
-* **registerInventoryGenerator** (String): Registers an inventory generator. The file is looked up in 'assets/SENDER-MODID/structures/inventoryGenerators/NAME'.
+* **registerStructure** (String): Registers a generating structure. The structure is looked up in 'assets/SENDER-MODID/structures/genericStructures/NAME.zip'.
+* **registerSilentStructure** (String): Registers a non-generating structure. The structure is looked up in 'assets/SENDER-MODID/structures/silentStructures/NAME.zip'.
+* **registerInventoryGenerator** (String): Registers an inventory generator. The file is looked up in 'assets/SENDER-MODID/structures/inventoryGenerators/NAME.json'.
 
 ## Useful Classes (Hard dependency)
 
