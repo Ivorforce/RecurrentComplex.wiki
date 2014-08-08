@@ -14,6 +14,7 @@ It is used for the following things:
 * **/selectReplace** can be used to replace all blocks of a certain type with another
 * **/selectCopy** copies the selection to the internal clipboard
 * **/selectMove** moves the selection, and its contents, to any position
+* **/selectDuplicate** duplicates the selection, and its contents, to any position
 
 ## Commands
 
@@ -23,6 +24,7 @@ It is used for the following things:
 * **/strucExport** exports the current selection to a structure - you can also use a name to copy/overwrite a certain structure's world data
 * **/strucEdit** edits a certain structure's configuration without changing its world data
 * **/strucPaste** pastes the selection from the internal clipboard
+* **/biomedict** lists any biome types' biomes, or any biome's biome types (Useful for structure generation info)
 
 ## Items and Blocks
 
@@ -30,7 +32,7 @@ It is used for the following things:
 
 * **negativeSpace:** Upon generation, this block is simply 'ignored' - it fills in what was there in the world previously. If you use air, the structure will overwrite everything with air - if you instead use only negative space, it will look like your structure doesn't even exist. Just play with it for some time, and use the other structures as an example to see how it's best used.
 
-* **naturalAir:** Generates a natural-looking pocket of air above it. If you need a lot of air above your structure, this is the way to go. This is especially useful for generating underground caves for some randomization in shape.
+* **naturalAir:** Generates a natural-looking pocket of air around it. If you need a lot of air above your structure, this is the way to go. This is especially useful for generating underground caves for some randomization in shape.
 
 * **Inventory Generators:** Fills chests and similar with random items on generation. You can look up more information [here](https://github.com/Ivorforce/StructureGen/wiki/Designing-a-good-inventory-generator)
 
