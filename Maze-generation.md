@@ -4,7 +4,7 @@ Mazes are an advanced type of structure - make sure you master the other areas f
 
 ### Step 1: Decide on a certain style
 
-Your maze needs a base room size (don't worry, you can have bigger rooms, too - this is the basic room size though), a certain style (like where exits are located and how they connect), and also certain dimensions (is your maze 2D? 3D?). 
+Your maze needs a base room size (don't worry, you can have bigger rooms, too - this is the basic tile size all rooms are based upon), a certain style (like where exits are located and how they connect), and also certain dimensions (is your maze 2D? 3D?). 
 
 ### Step 2: Build the components
 
