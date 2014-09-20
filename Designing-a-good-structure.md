@@ -9,7 +9,7 @@ If you don't know what any of these actually do, look up [Helpful Tools](https:/
 
 4. Place the natural floor, natural air, and negative space blocks. Usually, you want natural floor directly under the building and in a small fuzzy area around it, and the negative space directly or slightly offset from the top, to the sides, and under (if necessary) the natural floor. Don't be afraid to use a lot of it; it makes for excellent integration to simply copy what is already there. You usually only need the natural air for underground structures, if you want the area to look like a cave.
 
-5. Select the whole structure again, and use '/strucExport'. If you want to copy settings from a previous build, add the parameter 'MyAmazingPreviousStructure' to import its configuration.
+5. Select the whole structure again, and use '/strucExport'. If you want to copy settings from a previous build, add the parameter 'MyAmazingPreviouslyBuiltStructure' to import its configuration.
 
 ### Structure Configuration
 
