@@ -31,4 +31,4 @@ You are now in the structure configuration GUI.
 
 Once done, just save the structure under your desired name. If you want to back up your changes while you look something up, or change some small things, just save it anyway - you can always edit the structure info only by typing '/strucEdit MyAmazingStructure', or just the structure blocks by selecting it and running '/strucExport MyAmazingStructure'.
 
-You will the saved structure in 'structures/silentStructures', and it will automatically reload the structure list after save, so you can immediately generate it by using '/strucGen MyAmazingStructure'.
+You will find the saved structure in 'structures/silentStructures', and it will automatically reload the structure list after save, so you can immediately generate it by using '/strucGen MyAmazingStructure'.
