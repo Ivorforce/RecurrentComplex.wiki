@@ -1,13 +1,19 @@
-Welcome to the wiki! This might help you understand Recurrent Complex some more. and use it efficiently. If you have any questions or suggestions, throw them at me in the [forums](http://www.minecraftforum.net/topic/563257-172-ivorius-mods-drugs-statues-flags-boxes-of-doom-hamsters/), or add them to the project as issues.
+If you want information about the mod's functionality itself, look up [the wiki](http://minecraft-recurrent-complex.wikia.com/wiki/Minecraft_Recurrent_Complex_Wiki). 
 
-[Using and Configuring the mod](https://github.com/Ivorforce/RecurrentComplex/wiki/Using-and-configuring-the-mod)
+This page is a guide for using Recurrent Complex as a dependency.
 
-[Helpful Tools](https://github.com/Ivorforce/RecurrentComplex/wiki/Helpful-tools)
+## Intercomm Messages (Light dependency)
 
-[Designing a good structure](https://github.com/Ivorforce/RecurrentComplex/wiki/Designing-a-good-structure)
+Using this mod as a light dependency is very simple. 
 
-[Designing a good inventory generator](https://github.com/Ivorforce/RecurrentComplex/wiki/Designing-a-good-inventory-generator)
+Simply send messages to the mod (ID: 'reccomplex'), using the FMLIntercommHandler. If you want to use the more advanced features of the mod, like spawning structures yourself, you will need to add it as a hard dependency.
 
-[Maze Generation](https://github.com/Ivorforce/RecurrentComplex/wiki/Maze-generation)
+* **registerStructure** (String): Registers a generating structure. The structure is looked up in 'assets/SENDER-MODID/structures/genericStructures/NAME.zip'.
+* **registerSilentStructure** (String): Registers a non-generating structure. The structure is looked up in 'assets/SENDER-MODID/structures/silentStructures/NAME.zip'.
+* **registerInventoryGenerator** (String): Registers an inventory generator. The file is looked up in 'assets/SENDER-MODID/structures/inventoryGenerators/NAME.json'.
 
-[Information for modders](https://github.com/Ivorforce/RecurrentComplex/wiki/Modding-Information)
+## Useful Classes (Hard dependency)
+
+* **StructureHandler** for registering and retrieving structures
+* **InventoryGenerationHandler** for registering and retrieving inventory generators
+* **WorldGenStructures** for generating a structure generically
