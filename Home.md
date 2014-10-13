@@ -2,15 +2,11 @@ If you want information about the mod's functionality itself, look up [the wiki]
 
 This page is a guide for using Recurrent Complex as a dependency.
 
-## Intercomm Messages (Light dependency)
+## Light dependency
 
 Using this mod as a light dependency is very simple. 
 
-Simply send messages to the mod (ID: 'reccomplex'), using the FMLIntercommHandler. If you want to use the more advanced features of the mod, like spawning structures yourself, you will need to add it as a hard dependency.
-
-* **registerStructure** (String): Registers a generating structure. The structure is looked up in 'assets/SENDER-MODID/structures/genericStructures/NAME.zip'.
-* **registerSilentStructure** (String): Registers a non-generating structure. The structure is looked up in 'assets/SENDER-MODID/structures/silentStructures/NAME.zip'.
-* **registerInventoryGenerator** (String): Registers an inventory generator. The file is looked up in 'assets/SENDER-MODID/structures/inventoryGenerators/NAME.json'.
+You simply need to have Recurrent Complex installed, and place your structures in the correct directories, e.g. _assets/<modid>/structures/genericStructures_, _assets/<modid>/structures/silentStructures_ or _assets/<modid>/structures/inventoryGenerators_. They should be loaded by Recurrent Complex automatically.
 
 ## Useful Classes (Hard dependency)
 
