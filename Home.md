@@ -6,7 +6,12 @@ This page is a guide for using Recurrent Complex as a dependency.
 
 Using this mod as a light dependency is very simple. 
 
-You simply need to have Recurrent Complex installed, and place your structures in the correct directories, e.g. _assets/<modid>/structures/genericStructures_, _assets/<modid>/structures/silentStructures_ or _assets/<modid>/structures/inventoryGenerators_. They should be loaded by Recurrent Complex automatically.
+You simply need to have Recurrent Complex installed, and place your structures in the correct directories, e.g. 
+* _assets/<modid>/structures/genericStructures_
+* _assets/<modid>/structures/silentStructures_
+* _assets/<modid>/structures/inventoryGenerators_
+
+They should be loaded by Recurrent Complex automatically.
 
 ## Useful Classes (Hard dependency)
 
