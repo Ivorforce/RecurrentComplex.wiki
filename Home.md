@@ -13,7 +13,9 @@ You simply need to have Recurrent Complex installed, and place your [structures]
 
 They should be loaded by Recurrent Complex automatically. You can find more information about the directory structure [here](http://minecraft-recurrent-complex.wikia.com/wiki/File_Management).
 
-## Useful Classes (Hard dependency)
+## Hard dependency
+
+If you plan to use RC as a hard dependency, these might be classes worth looking into: 
 
 * **StructureHandler** for registering and retrieving structures
 * **InventoryGenerationHandler** for registering and retrieving inventory generators
