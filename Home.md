@@ -4,8 +4,10 @@ This page is a guide for using Recurrent Complex as a dependency.
 
 ## Light dependency
 
-Using RC as a light dependency means that it will work without RC being installed, but if it is installed, your mod will register its structures in it. This is very useful if you want to take advantage of RC's generation features, but don't want to force your fans to download it necessarily.
+Using RC as a light dependency means that it will work without RC being installed, but if it is installed, your mod can take advantage of it.
+There is a number of communication messages you can send RC - all found and documented in [RCCommunicationHandler](https://github.com/Ivorforce/RecurrentComplex/blob/master/src/main/java/ivorius/reccomplex/RCCommunicationHandler.java). To find out how to send FMLIntermodComm messages, please refer to the class itself
 
+RC will also automatically search any existing mods for structure files and similar, and register them in the registry without you having to add a single line of code.
 You simply need to have Recurrent Complex installed, and place your [structures](http://minecraft-recurrent-complex.wikia.com/wiki/Guide:_Building_a_Structure) in the correct directories, e.g. 
 * _assets/modid/structures/genericStructures_
 * _assets/modid/structures/silentStructures_
