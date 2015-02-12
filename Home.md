@@ -19,6 +19,6 @@ They should be loaded by Recurrent Complex automatically. You can find more info
 
 If you plan to use RC as a hard dependency, these might be classes worth looking into: 
 
-* **StructureHandler** for registering and retrieving structures
-* **InventoryGenerationHandler** for registering and retrieving inventory generators
+* **StructureRegistry** for registering and retrieving structures
+* **GenericItemCollectionRegistry** for registering and retrieving inventory generators
 * **WorldGenStructures** for generating a structure generically
