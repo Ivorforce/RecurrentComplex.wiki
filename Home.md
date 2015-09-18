@@ -8,10 +8,9 @@ Using RC as a light dependency means that it will work without RC being installe
 There is a number of communication messages you can send RC - all found and documented in [RCCommunicationHandler](https://github.com/Ivorforce/RecurrentComplex/blob/master/src/main/java/ivorius/reccomplex/RCCommunicationHandler.java). To find out how to send FMLIntermodComm messages, please refer to the class itself
 
 RC will also automatically search any existing mods for structure files and similar, and register them in the registry without you having to add a single line of code.
-You simply need to have Recurrent Complex installed, and place your [structures](http://minecraft-recurrent-complex.wikia.com/wiki/Guide:_Building_a_Structure) in the correct directories, e.g. 
+You simply need to have Recurrent Complex installed, and place your [structures](http://minecraft-recurrent-complex.wikia.com/wiki/Guide:_Building_a_Structure) and other resources in the correct directories, i.e.
 * _assets/modid/structures/active_
 * _assets/modid/structures/inactive_
-* _assets/modid/structures/inventoryGenerators_
 
 They should be loaded by Recurrent Complex automatically. You can find more information about the directory structure [here](http://minecraft-recurrent-complex.wikia.com/wiki/File_Management).
 
