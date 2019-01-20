@@ -9,7 +9,7 @@ ZIP - File. Describes a structure and its metadata. Contents:
 
 # rcig - Inventory Generator Component
 
-JSO File. Describes an inventory generator component used for dynamic inventory generation.
+JSON File. Describes an inventory generator component used for dynamic inventory generation.
 
 # rcnc - Natural Generation Category
 
